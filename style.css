@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; margin: 24px; background: #f5f7fa; color: #222; }
+h1 { text-align: center; }
+#message { text-align: center; color: #c0392b; }
+table { width: 100%; max-width: 900px; margin: 0 auto; border-collapse: collapse; background: #fff; }
+th, td { padding: 10px 14px; text-align: center; border-bottom: 1px solid #e3e6ea; }
+th { background: #1f2a44; color: #fff; letter-spacing: 0.5px; }
+tbody tr:hover { background: #eef3fb; }
+.team-logo { width: 32px; height: 32px; object-fit: contain; }
